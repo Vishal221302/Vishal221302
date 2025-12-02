@@ -1,7 +1,7 @@
 ![2000_600px](https://user-images.githubusercontent.com/111577682/188958119-501b4c74-38bf-4266-88f8-8e7b1bc098d9.png)
 
 <h1 align="center">Hi 👋, I'm Vishal Patel</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A Full Stack developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vishal221302&label=Profile%20views&color=0e75b6&style=flat" alt="vishal221302" /> </p>
 
