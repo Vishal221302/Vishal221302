@@ -1,34 +1,50 @@
-![2000_600px](https://user-images.githubusercontent.com/111577682/188958119-501b4c74-38bf-4266-88f8-8e7b1bc098d9.png)
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Vishal Patel</h1>
-<h3 align="center">A Full Stack developer from India</h3>
+<img src="./header.svg" width="100%" alt="Vishal Patel, Full Stack Developer from India" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vishal221302&label=Profile%20views&color=0e75b6&style=flat" alt="vishal221302" /> </p>
+![Profile views](https://komarev.com/ghpvc/?username=Vishal221302&style=flat-square&color=0ea5e9)
+[![Followers](https://img.shields.io/github/followers/Vishal221302?style=flat-square)](https://github.com/Vishal221302?tab=followers)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vishal221302" alt="vishal221302" /></a> </p>
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishalpatel221302@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishal221302?tab=repositories)
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+</div>
 
-- 🔭 I’m currently working on **Clone Projects**
+## ⚡ About Me
 
-- 🌱 I’m currently learning **Reactjs**
+I'm a **Full Stack Developer** from India who enjoys building web and mobile apps.
 
-- 👨‍💻 All of my projects are available at [https://github.com/Vishal221302](https://github.com/Vishal221302)
+- 🔭 Working on **clone projects and management apps**
+- 🌱 Learning **React.js**
+- 💬 Ask me about **React, React Native, MongoDB**
 
-- 💬 Ask me about **React native , Mongodb, Reactjs**
+## 💡 What I Work With
 
-- 📫 How to reach me **vishalpatel221302@gmail.com**
+| 🌐 Web | 📱 Mobile | 🗄️ Data and Tools |
+|:---:|:---:|:---:|
+| React, JavaScript, HTML, CSS, Sass, Bootstrap, Chart.js | React Native | MongoDB, Git, Babel, Photoshop |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,sass,bootstrap,mongodb,git,babel,ps" alt="Tech stack icons" />
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+## 🚀 Featured Projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vishal221302&show_icons=true&locale=en&layout=compact" alt="vishal221302" /></p>
+<table>
+<tr>
+<td width="50%"><h3>📦 Products Management</h3>Dashboard to manage products.<br><br><a href="https://github.com/Vishal221302/products-management-dashboard">View code →</a></td>
+<td width="50%"><h3>📋 Project Management</h3>App to manage projects.<br><br><a href="https://github.com/Vishal221302/Project-Management">View code →</a></td>
+</tr>
+<tr>
+<td><h3>🏫 SMS</h3>JavaScript project.<br><br><a href="https://github.com/Vishal221302/SMS">View code →</a></td>
+<td><h3>💼 Full Stack Portfolio</h3>My portfolio project.<br><br><a href="https://github.com/Vishal221302/Full-Stack-Portfolio">View code →</a></td>
+</tr>
+</table>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vishal221302&show_icons=true&locale=en" alt="vishal221302" /></p>
+## 📊 GitHub Activity
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishal221302&" alt="vishal221302" /></p>
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Vishal221302&theme=tokyonight&hide_current_streak=true" alt="GitHub contribution stats" />
 
+### 🤝 Let's build something together!
+</div>![Uploading header.svg…]()
