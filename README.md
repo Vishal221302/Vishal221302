@@ -10,214 +10,81 @@
 
 </div>
 
-## ⚡ Developer Overview
+## ⚡ About Me
 
-<div align="center">
-
-![Role](https://img.shields.io/badge/Role-Full_Stack_Developer-3b82f6?style=flat-square&labelColor=555)
-![Frontend](https://img.shields.io/badge/Frontend-React.js-8b5cf6?style=flat-square&labelColor=555)
-![Mobile](https://img.shields.io/badge/Mobile-React_Native-06b6d4?style=flat-square&labelColor=555)
-![Database](https://img.shields.io/badge/Database-MongoDB-10b981?style=flat-square&labelColor=555)
-
-</div>
-
-<table>
+<table width="100%">
 <tr>
-<td width="60%" valign="top">
-
-### 🚀 Developer Summary
-
-I build web and mobile applications with **React.js**, **React Native** and **MongoDB**, using **JavaScript**, **HTML**, **CSS** and **Sass**.
-
-I like learning by building: **clone projects**, **dashboards** and **management apps**.
-
-🎯 **Current Focus:** Getting better at React.js through real projects.
-
+<td width="50%" valign="top">
+<p>I am a <b>Full Stack Developer</b> from India who enjoys turning ideas into working web and mobile applications. I mostly work with <b>JavaScript</b>, using <b>React.js</b> for the web, <b>React Native</b> for mobile and <b>MongoDB</b> for data.</p>
+<p>I learn best by building: cloning real interfaces, creating small components and then using them in bigger projects like dashboards and management apps.</p>
 </td>
-<td width="40%" valign="top">
-
-### 📊 Developer Profile
-
-📍 **Location:** India<br>
-💼 **Role:** Full Stack Developer<br>
-🌱 **Learning:** React.js<br>
-💻 **Projects:** [GitHub Repositories](https://github.com/Vishal221302?tab=repositories)<br>
-📫 **Email:** [vishalpatel221302@gmail.com](mailto:vishalpatel221302@gmail.com)
-
-<!-- Apni details bhar kar is comment ke bahar le aayein:
-🎓 **Education:** Degree, College<br>
-🌐 **Portfolio:** https://your-link<br>
-⚡ **Availability:** Open to opportunities<br>
--->
-
+<td width="50%" valign="top">
+<p>📍 <b>Location:</b> India<br>
+💼 <b>Role:</b> Full Stack Developer<br>
+🔭 <b>Building:</b> Clone projects and management apps<br>
+🌱 <b>Learning:</b> Deeper React.js concepts<br>
+💬 <b>Ask me about:</b> React, React Native, MongoDB<br>
+📫 <b>Email:</b> <a href="mailto:vishalpatel221302@gmail.com">vishalpatel221302@gmail.com</a></p>
 </td>
 </tr>
 </table>
 
-## 💡 Core Technical Capabilities
+## 💡 Skills and Tools
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-### 💻 Web Development
-Building web interfaces with **React.js** and **JavaScript**.
-
-<img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-
+<p><b>💻 Web Development</b><br>Building responsive, component based interfaces with clean and reusable code.</p>
+<p><img src="https://skillicons.dev/icons?i=react,js,html,css" height="36" alt="react,js,html,css" /></p>
 </td>
 <td width="50%" valign="top">
-
-### 📱 Mobile Development
-Creating mobile apps with **React Native**.
-
-<img src="https://img.shields.io/badge/React_Native-0891b2?style=flat-square&logo=react&logoColor=white" alt="React Native" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-
+<p><b>🎨 UI and Styling</b><br>Creating neat layouts with Sass and Bootstrap, and editing visuals in Photoshop.</p>
+<p><img src="https://skillicons.dev/icons?i=sass,bootstrap,ps" height="36" alt="sass,bootstrap,ps" /></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🎨 UI and Styling
-Designing layouts with **CSS**, **Sass** and **Bootstrap**.
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square" alt="CSS3" />
-<img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-
+<p><b>📱 Mobile and Data</b><br>Making mobile apps with React Native and storing application data in MongoDB.</p>
+<p><img src="https://skillicons.dev/icons?i=react,mongodb" height="36" alt="react,mongodb" /></p>
 </td>
 <td width="50%" valign="top">
-
-### 🗄️ Database
-Storing application data with **MongoDB**.
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 Data Visualization
-Showing data as charts with **Chart.js**.
-
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🧰 Tools and Design
-Version control with **Git**, plus **Babel** and **Photoshop**.
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black" alt="Babel" />
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
-
+<p><b>🧰 Workflow</b><br>Managing code with Git and GitHub, using Babel, and showing data with Chart.js.</p>
+<p><img src="https://skillicons.dev/icons?i=git,github,babel" height="36" alt="git,github,babel" /></p>
 </td>
 </tr>
 </table>
-
-## 🛠️ Technical Skills
-
-<div align="center">
-
-### Languages
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square" alt="CSS3" />
-
-### Frontend and Mobile
-
-<img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/React_Native-0891b2?style=flat-square&logo=react&logoColor=white" alt="React Native" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-<img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
-
-### Database
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-
-### Tools
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black" alt="Babel" />
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
-
-</div>
 
 ## 🚀 Featured Projects
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-### 📦 Products Management Dashboard
-Dashboard to manage products.
-
-**Tech Stack:** JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/products-management-dashboard)
-
+<p><b><a href="https://github.com/Vishal221302/products-management-dashboard">📦 Products Management Dashboard</a></b><br>A dashboard focused on keeping product information organised and easy to manage from a single screen.</p>
+<p><code>JavaScript</code></p>
 </td>
 <td width="50%" valign="top">
-
-### 📋 Project Management
-App to manage projects.
-
-**Tech Stack:** JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/Project-Management)
-
+<p><b><a href="https://github.com/Vishal221302/Project-Management">📋 Project Management</a></b><br>An application built around planning and organising projects so that work stays clear and on track.</p>
+<p><code>JavaScript</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 💼 Full Stack Portfolio
-My full stack portfolio project.
-
-**Tech Stack:** JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/Full-Stack-Portfolio)
-
+<p><b><a href="https://github.com/Vishal221302/Full-Stack-Portfolio">💼 Full Stack Portfolio</a></b><br>My personal portfolio project, bringing together my work and skills as a full stack developer.</p>
+<p><code>JavaScript</code></p>
 </td>
 <td width="50%" valign="top">
-
-### 🏫 SMS
-JavaScript project.
-
-**Tech Stack:** JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/SMS)
-
+<p><b><a href="https://github.com/Vishal221302/SMS">🏫 SMS</a></b><br>A JavaScript project where I practise structuring a larger application and managing its data.</p>
+<p><code>JavaScript</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🔐 React Login Form
-A simple login form in React.
-
-**Tech Stack:** React, JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/React-Login-form)
-
+<p><b><a href="https://github.com/Vishal221302/React-Login-form">🔐 React Login Form</a></b><br>A simple and reusable login form that practises form inputs and component structure in React.</p>
+<p><code>React, JavaScript</code></p>
 </td>
 <td width="50%" valign="top">
-
-### 🪟 React Modal
-A simple and basic modal in React.
-
-**Tech Stack:** React, JavaScript
-
-🔗 [View Code](https://github.com/Vishal221302/create-basic-modale-react-js)
-
+<p><b><a href="https://github.com/Vishal221302/create-basic-modale-react-js">🪟 React Modal</a></b><br>A basic modal component that shows how to open and close popups cleanly in React.</p>
+<p><code>React, JavaScript</code></p>
 </td>
 </tr>
 </table>
